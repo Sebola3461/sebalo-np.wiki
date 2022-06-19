@@ -13,6 +13,9 @@
 ### Why the website is returning an error `Authorization token too old. Use !twitch link command again and reload this window`
 Because authorization tokens ins't infinites, for safety, you need to refresh it.
 
+### I need to run this program every time?
+Yes
+
 ### The bot doesn't reply to my commands
 Try to give mod permissions to the bot, this can happens if your chat is in unique-mode or followers only
 
